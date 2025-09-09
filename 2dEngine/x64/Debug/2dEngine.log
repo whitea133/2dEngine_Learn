@@ -1,3 +1,2 @@
 ﻿  main.cpp
-E:\CodeProject\2dEngine\2dEngine\main.cpp(5,2): error C2065: “SDL_”: 未声明的标识符
-E:\CodeProject\2dEngine\2dEngine\main.cpp(7,2): error C2143: 语法错误: 缺少“;”(在“return”的前面)
+  2dEngine.vcxproj -> E:\CodeProject\2dEngine\x64\Debug\2dEngine.exe

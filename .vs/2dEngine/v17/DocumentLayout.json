@@ -5,6 +5,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{3C8F1590-2660-46B0-940C-7FDD49D299C6}|2dEngine\\2dEngine.vcxproj|E:\\CodeProject\\2dEngine\\2dEngine\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{3C8F1590-2660-46B0-940C-7FDD49D299C6}|2dEngine\\2dEngine.vcxproj|solutionrelative:2dEngine\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F1590-2660-46B0-940C-7FDD49D299C6}|2dEngine\\2dEngine.vcxproj|E:\\CodeProject\\2dEngine\\2dEngine\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C8F1590-2660-46B0-940C-7FDD49D299C6}|2dEngine\\2dEngine.vcxproj|solutionrelative:2dEngine\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F1590-2660-46B0-940C-7FDD49D299C6}|2dEngine\\2dEngine.vcxproj|E:\\CodeProject\\2dEngine\\2dEngine\\Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C8F1590-2660-46B0-940C-7FDD49D299C6}|2dEngine\\2dEngine.vcxproj|solutionrelative:2dEngine\\Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,11 +42,37 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.hpp",
+              "DocumentMoniker": "E:\\CodeProject\\2dEngine\\2dEngine\\Game.hpp",
+              "RelativeDocumentMoniker": "2dEngine\\Game.hpp",
+              "ToolTip": "E:\\CodeProject\\2dEngine\\2dEngine\\Game.hpp",
+              "RelativeToolTip": "2dEngine\\Game.hpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-09T13:33:17.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "E:\\CodeProject\\2dEngine\\2dEngine\\Game.cpp",
+              "RelativeDocumentMoniker": "2dEngine\\Game.cpp",
+              "ToolTip": "E:\\CodeProject\\2dEngine\\2dEngine\\Game.cpp",
+              "RelativeToolTip": "2dEngine\\Game.cpp",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACUAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-09T13:32:19.48Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -48,9 +82,9 @@
               "RelativeDocumentMoniker": "2dEngine\\main.cpp",
               "ToolTip": "E:\\CodeProject\\2dEngine\\2dEngine\\main.cpp",
               "RelativeToolTip": "2dEngine\\main.cpp",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAFAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-08T17:57:00.701Z",
+              "WhenOpened": "2025-09-09T05:02:12.446Z",
               "EditorCaption": ""
             }
           ]
